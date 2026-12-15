@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="Quiz.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>QUIZ</h1>
+        <div id="start-screen">
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter Your Name">
+
+             <label for="roll-no">Roll No:</label>
+            <input type="number" id="roll-no" placeholder="Enter Your RollNo">
+
+            <label for="branch">Branch:</label>
+            <input type="text" id="branch" placeholder="Enter Your Branch">
+
+             <label for="course">Course:</label>
+            <input type="text" id="course" placeholder="Enter Your Course">
+            
+            <p>Test your knowledge!</p>
+            <button id="str-button">Start Quiz</button>
+        </div>
+        <div id="option-screen">
+            <h2 id="question">Question will Start Here</h2>
+            <div id="option">
+                <button class="option">Option 1</button>
+                <button class="option">Option 2</button>
+                <button class="option">Option 3</button>
+                <button class="option">Option 4</button>
+            </div>
+            <button id="next">Next</button>
+            <p id="score">Score:0</p>
+        </div>
+    </div>
+    <script src="Quiz.js"></script>
+</body>
+</html>

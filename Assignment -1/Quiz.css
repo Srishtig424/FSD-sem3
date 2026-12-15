@@ -1,0 +1,144 @@
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page */
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main quiz box */
+.quiz-container {
+    width: 450px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.quiz-container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+/* Start screen */
+#start-screen {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Labels */
+#start-screen label {
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+/* Input fields */
+#start-screen input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Input focus */
+#start-screen input:focus {
+    border-color: #4a6cf7;
+}
+
+/* Description */
+#start-screen p {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 15px;
+}
+
+/* Start button */
+#str-button {
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #4a6cf7;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#str-button:hover {
+    background: #3451c7;
+}
+
+/* Question screen */
+#option-screen {
+    display: none;
+}
+
+/* Question */
+#question {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+/* Options container */
+#option {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Option buttons */
+.option {
+    width: 100%;
+    padding: 12px;
+    text-align: left;
+    background: white;
+    border: 2px solid #ddd;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* Option hover */
+.option:hover {
+    background: #f0f3ff;
+    border-color: #4a6cf7;
+}
+
+/* Next button */
+#next {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    background: #4a6cf7;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#next:hover {
+    background: #3451c7;
+}
+
+/* Score */
+#score {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 16px;
+}
